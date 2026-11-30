@@ -1,0 +1,995 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.2" orientation="isometric" renderorder="right-down" width="30" height="40" tilewidth="64" tileheight="32" infinite="0" nextlayerid="9" nextobjectid="352">
+ <properties>
+  <property name="Background" value="acdc"/>
+  <property name="Name" value="allnet city1"/>
+  <property name="Song" value="/server/assets/loop1.ogg"/>
+ </properties>
+ <tileset firstgid="1" source="../assets/tiles/central_platform.tsx"/>
+ <tileset firstgid="241" source="../assets/tiles/central_arrows.tsx"/>
+ <tileset firstgid="245" source="../../../DawnLibServer-main/DawnLibServer-main/Server_12_22_2021/assets/tiles/central_arrows.tsx"/>
+ <tileset firstgid="249" source="../assets/tiles/vendor_desk.tsx"/>
+ <tileset firstgid="253" source="../assets/tiles/enclosed-water-tiles.tsx"/>
+ <tileset firstgid="301" source="../assets/tiles/stairs.tsx"/>
+ <tileset firstgid="304" source="../assets/tiles/coffee.tsx"/>
+ <tileset firstgid="308" source="../assets/tiles/hp_warp.tsx"/>
+ <tileset firstgid="313" source="../assets/tiles/cloud.tsx"/>
+ <tileset firstgid="325" source="../assets/tiles/rainbow_floor.tsx"/>
+ <tileset firstgid="341" source="../assets/tiles/floor.tsx"/>
+ <tileset firstgid="344" source="../assets/tiles/tree.tsx"/>
+ <tileset firstgid="348" source="../assets/tiles/bn6_securitycube.tsx"/>
+ <tileset firstgid="362" source="../assets/tiles/ArcadeCabinet.tsx"/>
+ <tileset firstgid="365" source="../assets/indy-trains/platforms.tsx"/>
+ <tileset firstgid="369" source="../../../shadis_hp-main/shadis_hp-main/assets/tiles/Bus Stop.tsx"/>
+ <tileset firstgid="370" source="../assets/indy-trains/Cyber_Rail.tsx"/>
+ <tileset firstgid="371" source="../assets/tiles/SlotMachine_OW.tsx"/>
+ <tileset firstgid="375" source="../assets/tiles/House A.tsx"/>
+ <tileset firstgid="376" source="../../../CyanServerTheBlock-main/CyanServerTheBlock-main/assets/tiles/bn6_securitycube.tsx"/>
+ <tileset firstgid="390" source="../assets/ezlibs-assets/ezmystery/pumpkindata.tsx"/>
+ <tileset firstgid="398" source="../assets/ezlibs-assets/ezmystery/GreenMysteryData.tsx"/>
+ <tileset firstgid="406" source="../assets/tiles/Clouds.tsx"/>
+ <tileset firstgid="446" source="../assets/tiles/gate.tsx"/>
+ <tileset firstgid="451" source="../assets/tiles/pokemon_small_32x32_32x32.tsx"/>
+ <tileset firstgid="483" source="../../../server-main/server-main/assets/central_arrows.tsx"/>
+ <tileset firstgid="487" source="../assets/fishing/ex.tsx"/>
+ <tileset firstgid="488" source="../assets/tiles/ZeroAccountTileset.tsx"/>
+ <tileset firstgid="522" source="../assets/tiles/EXE6_Shortcuts.tsx"/>
+ <tileset firstgid="570" source="../assets/tiles/Bn4_5Tilesets.tsx"/>
+ <tileset firstgid="572" source="../assets/tiles/test_building.tsx"/>
+ <tileset firstgid="573" source="../assets/tiles/test_building_stackable.tsx"/>
+ <tileset firstgid="574" source="../assets/tiles/test_building_top.tsx"/>
+ <layer id="1" name="Tile Layer 1" width="30" height="40">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,254,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,254,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,2147483949,0,0,2147483949,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,34,29,29,35,0,0,17,9,9,27,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,38,0,0,0,0,0,0,0,0,38,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,38,0,0,342,0,342,0,0,0,38,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,38,0,0,342,342,342,0,0,0,38,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,38,0,0,0,28,0,0,0,0,38,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,42,0,0,0,32,0,0,0,0,42,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,2,3,3,3,3,3,3,3,3,3,3,13,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,1,12,12,12,12,12,12,12,12,12,12,23,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,1,12,12,12,12,12,12,12,12,12,12,23,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,1,12,12,12,12,12,12,12,12,12,12,23,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,1,12,12,12,12,12,12,12,12,12,12,23,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,1,12,12,12,12,12,12,12,12,12,12,23,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,1,12,12,12,12,12,12,12,12,12,12,23,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,1,12,12,12,12,12,12,12,12,12,12,23,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,11,21,21,21,21,21,21,21,21,21,21,22,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2147483681,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,38,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,38,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,48,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,32,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,243,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="2" name="Object Layer 1">
+  <object id="2" name="to default" type="Radius Warp" x="491.75" y="1171.58">
+   <properties>
+    <property name="Activation Radius" type="float" value="0.6"/>
+    <property name="Arrival Animation" value="arrow_down_left_in"/>
+    <property name="Leave Animation" value="arrow_down_left_out"/>
+    <property name="Target Area" value="default"/>
+    <property name="Target Object" value="79"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="5" gid="249" x="332.5" y="809.5" width="35" height="45"/>
+  <object id="6" gid="250" x="364.667" y="808.667" width="35" height="45"/>
+  <object id="7" gid="250" x="383.833" y="807.5" width="35" height="45">
+   <properties>
+    <property name="Interact Relay" type="object" value="301"/>
+   </properties>
+  </object>
+  <object id="8" gid="250" x="401.167" y="806.833" width="35" height="45">
+   <properties>
+    <property name="Interact Relay" type="object" value="301"/>
+   </properties>
+  </object>
+  <object id="9" gid="250" x="421" y="806.333" width="35" height="45">
+   <properties>
+    <property name="Interact Relay" type="object" value="301"/>
+   </properties>
+  </object>
+  <object id="10" gid="250" x="441" y="806.333" width="35" height="45"/>
+  <object id="11" gid="250" x="461.333" y="806" width="35" height="45">
+   <properties>
+    <property name="Interact Relay" type="object" value="223"/>
+   </properties>
+  </object>
+  <object id="12" gid="250" x="482" y="806" width="35" height="45">
+   <properties>
+    <property name="Interact Relay" type="object" value="223"/>
+   </properties>
+  </object>
+  <object id="13" gid="250" x="502.833" y="805.833" width="35" height="45"/>
+  <object id="14" gid="250" x="523.167" y="806.167" width="35" height="45"/>
+  <object id="15" gid="250" x="542.5" y="805.5" width="35" height="45"/>
+  <object id="16" gid="250" x="542.5" y="805.5" width="35" height="45"/>
+  <object id="20" gid="250" x="563.333" y="805.333" width="35" height="45"/>
+  <object id="21" gid="250" x="583.333" y="806" width="35" height="45"/>
+  <object id="22" gid="250" x="603.333" y="805.333" width="35" height="45">
+   <properties>
+    <property name="Interact Relay" type="object" value="199"/>
+   </properties>
+  </object>
+  <object id="23" gid="251" x="618.167" y="800.5" width="35" height="45">
+   <properties>
+    <property name="Interact Relay" type="object" value="199"/>
+   </properties>
+  </object>
+  <object id="25" name="cop" type="NPC" x="323.667" y="829">
+   <properties>
+    <property name="Asset Name" value="official-navi-exe6_orange"/>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Down Right"/>
+    <property name="Mugshot" value="player"/>
+    <property name="Next 1" type="object" value="26"/>
+    <property name="Text 1" value="hey, whats the password to alterna"/>
+    <property name="Wait Time" value="2"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="26" name="anser" type="Dialogue " x="315.666" y="825.667">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Down Right"/>
+    <property name="Mugshot" value="official-navi-exe6_orange"/>
+    <property name="Next 1" type="object" value="27"/>
+    <property name="Text 1" value="there no password. because the warp has shut down"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="27" name="more anser" type="Dialogue " x="297.833" y="788.167">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Down Right"/>
+    <property name="Mugshot" value="official-navi-exe6_orange"/>
+    <property name="Next 1" type="object" value="28"/>
+    <property name="Text 1" value="because the area  has &quot;it&quot; in it"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="28" name=" and more anser" type="Dialogue " x="270.333" y="797.667">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Down Right"/>
+    <property name="Mugshot" value="official-navi-exe6_orange"/>
+    <property name="Next 1" type="object" value="29"/>
+    <property name="Text 1" value="and the dev is working on the area"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="29" name="more anser" type="Dialogue " x="256" y="776">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Down Right"/>
+    <property name="Mugshot" value="official-navi-exe6_orange"/>
+    <property name="Text 1" value="so wait until like v2.0 maybe to see"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="199" name="non-shopkeeper" type="NPC" x="604.75" y="776.25">
+   <properties>
+    <property name="Asset Name" value="female-navi-exe6_yellow"/>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Down Left"/>
+    <property name="Mugshot" value="female-navi-exe6_yellow"/>
+    <property name="Next 1" type="object" value="200"/>
+    <property name="Text 1" value="the area above me is the sky caisno and train"/>
+    <property name="Wait Time" value="2"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="200" name="anser" type="Dialogue " x="580.25" y="728.25">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Down Left"/>
+    <property name="Mugshot" value="player"/>
+    <property name="Next 1" type="object" value="202"/>
+    <property name="Text 1" value="thanks, but do you  sell stuff"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="201" name="anser" type="Dialogue " x="580" y="728">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Down Right"/>
+    <property name="Mugshot" value="player"/>
+    <property name="Next 1" type="object" value="0"/>
+    <property name="Text 1" value="thanks, but do you  sell stuff"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="202" name="anser" type="Dialogue " x="578.375" y="696.125">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Down Left"/>
+    <property name="Mugshot" value="female-navi-exe6_yellow"/>
+    <property name="Next 1" type="object" value="203"/>
+    <property name="Text 1" value=" No, i just stand"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="203" name="anser" type="Dialogue " x="570" y="661">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Down Left"/>
+    <property name="Mugshot" value="player"/>
+    <property name="Text 1" value="ok"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="213" name="anser" type="Dialogue " x="727.333" y="891.667">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Down Right"/>
+    <property name="Mugshot" value="player"/>
+    <property name="Text 1" value="thanks :)"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="217" gid="375" x="494.75" y="644.583" width="120.667" height="112"/>
+  <object id="219" name="to default" type="Radius Warp" x="462.25" y="655.75">
+   <properties>
+    <property name="Activation Radius" type="float" value="0.6"/>
+    <property name="Arrival Animation" value="arrow_up_right_in"/>
+    <property name="Leave Animation" value="arrow_up_right_out"/>
+    <property name="Target Area" value="house"/>
+    <property name="Target Object" value="107"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="223" name="Housekeeper" type="NPC" x="464.333" y="772.333">
+   <properties>
+    <property name="Asset Name" value="prog"/>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Down Left"/>
+    <property name="Mugshot" value="prog"/>
+    <property name="Next 1" type="object" value="224"/>
+    <property name="Text 1" value="will you like a house for 1m zenny"/>
+    <property name="Wait Time" value="2"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="224" name="anser" type="Dialogue " x="464" y="760">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Down Left"/>
+    <property name="Mugshot" value="player"/>
+    <property name="Next 1" type="object" value="225"/>
+    <property name="Text 1" value=" 1M ZENNY, IS THIS NEW YORK"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="225" name="anserQ" type="Dialogue " x="448" y="752">
+   <properties>
+    <property name="Dialogue Type" value="question"/>
+    <property name="Direction" value="Down Left"/>
+    <property name="Mugshot" value="prog"/>
+    <property name="Next 1" type="object" value="226"/>
+    <property name="Next 2" type="object" value="227"/>
+    <property name="Text 1" value="Yes, do you want it or not"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="226" name="Yes" type="Dialogue" x="432" y="736">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Text 1" value="alright, then go to the cube"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="227" name="no" type="Dialogue" x="440" y="728">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Text 1" value="then leave"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="301" name="Merchant qel" type="NPC" x="392" y="776">
+   <properties>
+    <property name="Asset Name" value="prog"/>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Down Left"/>
+    <property name="Mugshot" value="prog"/>
+    <property name="Next 1" type="object" value="289"/>
+    <property name="Text 1" value="Welcome, I sell tokens"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+ <layer id="3" name="Tile Layer 2" width="30" height="40" offsetx="0" offsety="-16">
+  <data encoding="csv">
+370,370,370,370,370,370,370,370,370,370,370,370,370,370,370,370,370,370,370,370,370,370,370,370,370,370,370,370,370,370,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,2147483950,0,0,2147483950,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="5" name="Object Layer 2" offsetx="0" offsety="-16">
+  <object id="331" gid="573" x="704" y="496" width="192" height="192"/>
+  <object id="342" gid="572" x="56" y="600" width="192" height="160"/>
+  <object id="348" gid="572" x="896" y="312" width="192" height="160"/>
+ </objectgroup>
+ <layer id="4" name="Tile Layer 3" width="30" height="40" offsetx="0" offsety="-32">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,365,366,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,152,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,122,123,123,123,133,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,121,132,132,132,143,0,0,0,0,0,0,0,0,0,0,0,
+62,63,63,63,63,63,63,63,63,73,0,0,0,0,121,132,132,132,143,0,0,0,0,0,0,0,0,0,0,0,
+61,72,72,72,72,72,72,72,72,83,0,0,0,0,131,141,141,141,142,0,0,0,0,0,0,0,0,0,0,0,
+61,72,263,267,267,267,267,265,72,83,0,0,0,0,0,0,163,0,0,0,0,0,0,0,0,0,0,0,0,0,
+61,72,262,254,254,254,254,268,72,83,0,0,0,0,0,0,148,0,0,0,0,0,0,0,0,0,0,0,0,0,
+61,72,262,254,254,254,254,268,72,83,93,99,99,87,0,0,168,0,0,0,0,0,0,0,0,0,0,0,0,0,
+61,72,262,254,254,254,254,268,72,83,0,0,0,88,0,0,168,0,0,0,0,0,0,0,0,0,0,0,0,0,
+61,72,262,254,254,254,254,268,72,83,0,0,0,88,0,0,168,0,0,0,0,0,0,0,0,0,0,0,0,0,
+61,72,261,266,266,266,266,264,72,83,0,0,0,78,0,0,168,0,0,0,0,0,0,0,0,0,0,0,0,0,
+61,72,72,72,72,72,72,72,72,83,0,0,0,112,0,0,172,0,0,0,0,0,0,0,0,0,0,0,0,0,
+71,81,81,81,81,81,81,81,81,82,0,0,0,28,0,0,28,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,103,0,0,0,0,0,0,0,0,2147483951,0,0,2147483951,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,98,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,98,0,0,47,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,98,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,98,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,98,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,49,49,49,232,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,208,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,208,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,208,0,570,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,212,0,570,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+182,183,183,183,183,183,183,193,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+181,192,192,192,192,192,192,203,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+181,192,192,192,192,192,192,203,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+181,192,192,192,192,192,192,203,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+181,192,192,192,192,192,192,203,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2147483950,0,0,0,
+181,192,192,192,192,192,192,203,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,342,341,341,341,341,341,342,
+181,192,192,192,192,192,192,203,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,342,341,341,341,341,341,342,
+181,192,192,192,192,192,192,203,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,342,341,341,341,341,341,342,
+181,192,192,192,192,192,192,203,183,183,183,183,193,0,186,209,209,209,207,0,0,0,0,342,341,341,341,341,341,342,
+181,192,192,192,192,192,192,192,192,192,192,192,203,0,198,0,0,0,208,0,0,0,0,342,341,341,341,341,341,342,
+181,192,192,192,192,192,192,192,192,192,192,192,203,209,215,0,0,0,208,0,0,0,0,342,341,341,341,341,341,342,
+181,192,192,192,192,192,192,192,192,192,192,192,203,0,0,0,0,0,197,209,219,219,219,341,341,341,341,341,341,342,
+181,192,192,192,192,192,192,192,192,192,192,192,203,0,0,0,0,0,0,0,0,0,0,342,341,341,341,341,341,342,
+191,201,201,201,201,201,201,201,201,201,201,201,202,0,0,0,0,0,0,0,0,0,0,342,342,342,342,342,342,342
+</data>
+ </layer>
+ <objectgroup id="7" name="Object Layer 3" offsetx="0" offsety="-32">
+  <object id="55" name=" sky canisno" type="Custom Warp" gid="309" x="491.667" y="130.333" width="114" height="64">
+   <properties>
+    <property name="Direction" value="Down Left"/>
+    <property name="Target Area" value="sky canisno"/>
+    <property name="Target Object" value="205"/>
+   </properties>
+  </object>
+  <object id="62" name="fisher" type="NPC" x="34" y="432.667">
+   <properties>
+    <property name="Asset Name" value="fisherprog"/>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Down Right"/>
+    <property name="Mugshot" value="fisherprog"/>
+    <property name="Text 1" value="gottgo fishing, just like in WcityHP"/>
+    <property name="Wait Time" value="2"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="67" gid="344" x="48.25" y="1009.75" width="44" height="61"/>
+  <object id="68" gid="344" x="50.25" y="1046.75" width="44" height="61"/>
+  <object id="69" gid="344" x="47" y="1076" width="44" height="61"/>
+  <object id="70" gid="344" x="47" y="1106" width="44" height="61"/>
+  <object id="71" gid="344" x="50.5" y="1137.5" width="44" height="61"/>
+  <object id="72" gid="344" x="50.25" y="1172.75" width="44" height="61"/>
+  <object id="73" gid="344" x="48.75" y="1197.25" width="44" height="61"/>
+  <object id="74" gid="344" x="45" y="1229" width="44" height="61"/>
+  <object id="75" gid="344" x="77" y="1235" width="44" height="61"/>
+  <object id="76" gid="344" x="113" y="1233" width="44" height="61"/>
+  <object id="77" gid="344" x="148.25" y="1235.75" width="44" height="61"/>
+  <object id="78" gid="344" x="178.25" y="1235.75" width="44" height="61"/>
+  <object id="79" gid="344" x="213" y="1238" width="44" height="61"/>
+  <object id="80" gid="344" x="241.25" y="1235.75" width="44" height="61"/>
+  <object id="81" gid="344" x="272.5" y="1235.5" width="44" height="61"/>
+  <object id="82" gid="344" x="307.5" y="1233.5" width="44" height="61"/>
+  <object id="83" gid="344" x="334.5" y="1230.5" width="44" height="61"/>
+  <object id="84" gid="344" x="367.25" y="1233.75" width="44" height="61"/>
+  <object id="85" gid="344" x="368.25" y="1139.75" width="44" height="61"/>
+  <object id="86" gid="344" x="343.25" y="1142.75" width="44" height="61"/>
+  <object id="87" gid="344" x="315" y="1143" width="44" height="61"/>
+  <object id="88" gid="344" x="286.25" y="1144.75" width="44" height="61"/>
+  <object id="89" gid="344" x="251.25" y="1145.75" width="44" height="61"/>
+  <object id="90" gid="344" x="251.25" y="1145.75" width="44" height="61"/>
+  <object id="91" gid="344" x="213.25" y="1143.75" width="44" height="61"/>
+  <object id="92" gid="344" x="209.75" y="1104.25" width="44" height="61"/>
+  <object id="93" gid="344" x="215.25" y="1070.75" width="44" height="61"/>
+  <object id="94" gid="344" x="211.25" y="1036.75" width="44" height="61"/>
+  <object id="95" gid="344" x="214.25" y="1010.75" width="44" height="61"/>
+  <object id="96" gid="344" x="213" y="976" width="44" height="61"/>
+  <object id="97" gid="344" x="209.5" y="945.5" width="44" height="61"/>
+  <object id="98" gid="344" x="212.75" y="914.25" width="44" height="61"/>
+  <object id="99" gid="344" x="216" y="896" width="44" height="61"/>
+  <object id="100" gid="344" x="50.25" y="880.75" width="44" height="61"/>
+  <object id="101" gid="344" x="49.5" y="908.5" width="44" height="61"/>
+  <object id="102" gid="344" x="50.5" y="944.5" width="44" height="61"/>
+  <object id="103" gid="344" x="52.5" y="976.5" width="44" height="61"/>
+  <object id="127" gid="344" x="754" y="1011" width="44" height="61"/>
+  <object id="128" gid="344" x="753.5" y="1045.5" width="44" height="61"/>
+  <object id="129" gid="344" x="755.5" y="1075.5" width="44" height="61"/>
+  <object id="130" gid="344" x="754" y="1108" width="44" height="61"/>
+  <object id="131" gid="344" x="755" y="1139" width="44" height="61"/>
+  <object id="132" gid="344" x="751.5" y="1167.5" width="44" height="61"/>
+  <object id="133" gid="344" x="753.5" y="1236.5" width="44" height="61"/>
+  <object id="134" gid="344" x="757.75" y="1266.25" width="44" height="61"/>
+  <object id="135" gid="344" x="784.75" y="1268.25" width="44" height="61"/>
+  <object id="136" gid="344" x="816" y="1269" width="44" height="61"/>
+  <object id="137" gid="344" x="853.75" y="1271.25" width="44" height="61"/>
+  <object id="138" gid="344" x="884.5" y="1269.5" width="44" height="61"/>
+  <object id="139" gid="344" x="925" y="1274" width="44" height="61"/>
+  <object id="140" gid="344" x="949.25" y="1264.75" width="44" height="61"/>
+  <object id="141" gid="344" x="955" y="1239" width="44" height="61"/>
+  <object id="142" gid="344" x="952.25" y="1208.75" width="44" height="61"/>
+  <object id="143" gid="344" x="950.75" y="1177.25" width="44" height="61"/>
+  <object id="144" gid="344" x="959.25" y="1149.75" width="44" height="61"/>
+  <object id="145" gid="344" x="951" y="1112" width="44" height="61"/>
+  <object id="146" gid="344" x="945.75" y="1078.25" width="44" height="61"/>
+  <object id="147" gid="344" x="950.5" y="1045.5" width="44" height="61"/>
+  <object id="148" gid="344" x="962.75" y="1021.25" width="44" height="61"/>
+  <object id="181" name="ShaDisCond" type="Conductor" x="503.667" y="55">
+   <properties>
+    <property name="1 Area" value="64.23.226.84:8766,trainstation,WebBrowser"/>
+    <property name="1 Name" value="WebBrowser"/>
+    <property name="1 Type" value="Server"/>
+    <property name="2 Area" value="138.197.119.219:1928,default,train"/>
+    <property name="2 Name" value="The Block Server"/>
+    <property name="2 Type" value="Server"/>
+    <property name="3 Area" value="85.215.186.121:3333,acdc1,MainTrain"/>
+    <property name="3 Name" value="BN3 ACDC Station"/>
+    <property name="3 Type" value="Server"/>
+    <property name="4 Area" value="server.keristero.com:8769,default,train"/>
+    <property name="4 Name" value="Gravy Yum Server"/>
+    <property name="4 Type" value="Server"/>
+    <property name="5 Area" value="ONB.clewis.dad:3000,default,CLTrain1"/>
+    <property name="5 Name" value="CL_Net1"/>
+    <property name="5 Type" value="Server"/>
+    <property name="6 Area" value="96.60.137.203:8767,UnderSquare,Undersquare Train"/>
+    <property name="6 Name" value="ShaDisHP"/>
+    <property name="6 Type" value="Server"/>
+    <property name="7 Area" value="64.23.226.84:3000,default,train"/>
+    <property name="7 Name" value="Central Station"/>
+    <property name="7 Type" value="Server"/>
+    <property name="Train" value="ShaDisHP"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="182" name="Bus Stop" gid="369" x="500.833" y="101.333" width="16" height="53">
+   <properties>
+    <property name="Flavor" value="Cyber Metro"/>
+   </properties>
+  </object>
+  <object id="184" name="c*nty b*tch" type="NPC" x="816" y="1016">
+   <properties>
+    <property name="Asset Name" value="purple-navi-shanghai"/>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Down Right"/>
+    <property name="Mugshot" value="purple-navi-shanghai"/>
+    <property name="Next 1" type="object" value="212"/>
+    <property name="Player Exclusive" type="bool" value="false"/>
+    <property name="Take Item" type="bool" value="false"/>
+    <property name="Text 1" value="Hello"/>
+    <property name="Wait Time" value="2"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="212" name="gift zenny" type="Dialogue" x="752.25" y="962.75">
+   <properties>
+    <property name="Amount" type="int" value="5000"/>
+    <property name="Dialogue Type" value="none"/>
+    <property name="Event Name" value="Gift Monies"/>
+    <property name="Next 1" type="object" value="213"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="229" type="Mystery Datum" gid="398" x="288" y="192" width="14" height="43">
+   <properties>
+    <property name="Amount" type="int" value="500"/>
+    <property name="Once" type="bool" value="true"/>
+    <property name="Type" value="money"/>
+   </properties>
+  </object>
+  <object id="268" gid="259" x="760" y="664" width="64" height="36"/>
+  <object id="269" gid="259" x="608" y="504" width="64" height="36"/>
+  <object id="282" name="arcade owner" type="NPC" x="880" y="1008">
+   <properties>
+    <property name="Asset Name" value="orange-normal-shanghai"/>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Up Left"/>
+    <property name="Mugshot" value="orange-normal-shanghai"/>
+    <property name="Next 1" type="object" value="284"/>
+    <property name="Text 1" value="i can give the password to cyber arcade but you have watch this video and do a quiz"/>
+    <property name="Wait Time" value="2"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="284" name="anser" type="Dialogue " x="888" y="968">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Up Left"/>
+    <property name="Mugshot" value="orange-normal-shanghai"/>
+    <property name="Next 1" type="object" value="285"/>
+    <property name="Text 1" value="https://youtube.com/shorts/TD3_Na5fmIw?si=SsP00uzpwKTDOq8u"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="285" name="anser" type="Dialogue " x="912" y="936">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Up Left"/>
+    <property name="Mugshot" value="orange-normal-shanghai"/>
+    <property name="Next 1" type="object" value="303"/>
+    <property name="Text 1" value="which ghost will chase"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="287" name="to default" type="Radius Warp" x="40" y="688">
+   <properties>
+    <property name="Activation Radius" type="float" value="0.6"/>
+    <property name="Arrival Animation" value="arrow_up_left_in"/>
+    <property name="Leave Animation" value="arrow_up_left_out"/>
+    <property name="Target Area" value="allnet2"/>
+    <property name="Target Object" value=""/>
+   </properties>
+   <point/>
+  </object>
+  <object id="298" type="Mystery Datum" gid="390" x="88" y="1184" width="26" height="57">
+   <properties>
+    <property name="Amount" type="int" value="1"/>
+    <property name="Locked" type="bool" value="true"/>
+    <property name="Name" value="hyper_card"/>
+    <property name="Next 1" type="object" value="299"/>
+    <property name="Once" type="bool" value="true"/>
+    <property name="Solid" type="bool" value="true"/>
+    <property name="Type" value="item"/>
+   </properties>
+  </object>
+  <object id="299" name="Hyper_card" type="Item" x="-24" y="1152">
+   <properties>
+    <property name="Amount" type="int" value="1"/>
+    <property name="Name" value="hyper_card"/>
+    <property name="Type" value="keyitem"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="300" name="Unlocker" type="Item" x="432" y="696">
+   <properties>
+    <property name="Amount" type="int" value="99"/>
+    <property name="Description" value="unlock some stuff"/>
+    <property name="Name" value="Unlocker"/>
+    <property name="Price" type="int" value="400"/>
+    <property name="Type" value="keyitem"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="303" name="anserT" type="Dialogue " x="936" y="928">
+   <properties>
+    <property name="Dialogue Type" value="quiz"/>
+    <property name="Direction" value="Up Left"/>
+    <property name="Mugshot" value="orange-normal-shanghai"/>
+    <property name="Next 1" type="object" value="306"/>
+    <property name="Next 2" type="object" value="305"/>
+    <property name="Next 3" type="object" value="304"/>
+    <property name="Text 1" value="Red"/>
+    <property name="Text 2" value="Blue"/>
+    <property name="Text 3" value="Pink"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="304" name="Wanser" type="Dialogue " x="992" y="960">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Up Left"/>
+    <property name="Mugshot" value="orange-normal-shanghai"/>
+    <property name="Text 1" value="incorrect"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="305" name="Wanser" type="Dialogue " x="992" y="936">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Up Left"/>
+    <property name="Mugshot" value="orange-normal-shanghai"/>
+    <property name="Text 1" value="incorrect"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="306" name="Ranser" type="Dialogue " x="984" y="904">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Up Left"/>
+    <property name="Mugshot" value="orange-normal-shanghai"/>
+    <property name="Next 1" type="object" value="307"/>
+    <property name="Text 1" value="correct"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="307" name="anser" type="Dialogue " x="1016" y="912">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Up Left"/>
+    <property name="Mugshot" value="orange-normal-shanghai"/>
+    <property name="Next 1" type="object" value="308"/>
+    <property name="Text 1" value="which ghost wil try to cut you off"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="308" name="anserT" type="Dialogue " x="1056" y="944">
+   <properties>
+    <property name="Dialogue Type" value="quiz"/>
+    <property name="Direction" value="Up Left"/>
+    <property name="Mugshot" value="orange-normal-shanghai"/>
+    <property name="Next 1" type="object" value="310"/>
+    <property name="Next 2" type="object" value="311"/>
+    <property name="Next 3" type="object" value="309"/>
+    <property name="Text 1" value="Blue"/>
+    <property name="Text 2" value="Pink"/>
+    <property name="Text 3" value="Orange"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="309" name="Wanser" type="Dialogue " x="1104" y="1000">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Up Left"/>
+    <property name="Mugshot" value="orange-normal-shanghai"/>
+    <property name="Text 1" value="incorrect"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="310" name="Wanser" type="Dialogue " x="1096" y="936">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Up Left"/>
+    <property name="Mugshot" value="orange-normal-shanghai"/>
+    <property name="Text 1" value="incorrect"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="311" name="Ranser" type="Dialogue " x="1104" y="968">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Up Left"/>
+    <property name="Mugshot" value="orange-normal-shanghai"/>
+    <property name="Next 1" type="object" value="313"/>
+    <property name="Text 1" value="correct"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="313" name="anser" type="Dialogue " x="1152" y="1016">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Up Left"/>
+    <property name="Mugshot" value="orange-normal-shanghai"/>
+    <property name="Next 1" type="object" value="314"/>
+    <property name="Text 1" value="which ghost wil try to close in of both side with red"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="315" name="Wanser" type="Dialogue " x="1208" y="1088">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Up Left"/>
+    <property name="Mugshot" value="orange-normal-shanghai"/>
+    <property name="Text 1" value="incorrect"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="316" name="Wanser" type="Dialogue " x="1184" y="1104">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Up Left"/>
+    <property name="Mugshot" value="orange-normal-shanghai"/>
+    <property name="Text 1" value="incorrect"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="317" name="Ranser" type="Dialogue " x="1232" y="1064">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Up Left"/>
+    <property name="Mugshot" value="orange-normal-shanghai"/>
+    <property name="Next 1" type="object" value="318"/>
+    <property name="Text 1" value="correct"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="318" name="anser" type="Dialogue " x="1256" y="1032">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Direction" value="Up Left"/>
+    <property name="Mugshot" value="orange-normal-shanghai"/>
+    <property name="Text 1" value="ok the is &quot;pac-maner&quot;"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="323" gid="2147484094" x="64" y="696" width="34" height="52">
+   <properties>
+    <property name="Flavor" value=" City under construction"/>
+   </properties>
+  </object>
+  <object id="324" gid="483" x="-40" y="648" width="96" height="64"/>
+  <object id="325" type="Checkpoint" gid="348" x="208" y="816" width="48" height="52">
+   <properties>
+    <property name="Description" value=""/>
+    <property name="Key Name" value="all_card"/>
+    <property name="Once" type="bool" value="true"/>
+    <property name="Skip Prompt" type="bool" value="false"/>
+    <property name="Unlock Failed Message" value="let's go to SPACE"/>
+    <property name="Unlocked Message" value="Hoe"/>
+   </properties>
+  </object>
+  <object id="326" type="Custom Warp" gid="2147484210" x="192" y="768" width="64" height="40">
+   <properties>
+    <property name="Direction" value="Down Left"/>
+    <property name="Target Area" value="UwU"/>
+    <property name="Target Object" value=""/>
+   </properties>
+  </object>
+  <object id="334" gid="574" x="696" y="488" width="192" height="160"/>
+  <object id="335" gid="573" x="320" y="736" width="80" height="112"/>
+  <object id="336" gid="573" x="400" y="160" width="192" height="192"/>
+  <object id="343" gid="573" x="8" y="552" width="192" height="192"/>
+  <object id="349" gid="573" x="872" y="288" width="192" height="192"/>
+ </objectgroup>
+ <layer id="6" name="Tile Layer 4" width="30" height="40" offsetx="0" offsety="-48">
+  <data encoding="csv">
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,422,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,343,343,343,343,343,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,343,335,335,335,343,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,343,335,335,335,343,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,343,335,335,335,343,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,343,335,335,335,343,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,343,343,335,343,343,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,335,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,335,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,2147483951,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,
+0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0,0
+</data>
+ </layer>
+ <objectgroup id="8" name="Object Layer 4" offsetx="0" offsety="-48">
+  <object id="149" gid="313" x="709.667" y="1010" width="92" height="51"/>
+  <object id="150" gid="313" x="715" y="1086.33" width="92" height="51"/>
+  <object id="151" gid="313" x="721.083" y="1154.25" width="92" height="51"/>
+  <object id="152" gid="313" x="721.917" y="1271.42" width="92" height="51"/>
+  <object id="153" gid="313" x="772" y="1314.67" width="92" height="51"/>
+  <object id="154" gid="313" x="850.25" y="1333.75" width="92" height="51"/>
+  <object id="155" gid="313" x="899.5" y="1322.5" width="92" height="51"/>
+  <object id="156" gid="313" x="982" y="1311" width="92" height="51"/>
+  <object id="157" gid="313" x="1008.25" y="1243.75" width="92" height="51"/>
+  <object id="158" gid="313" x="1015" y="1171" width="92" height="51"/>
+  <object id="159" gid="313" x="1010.25" y="1086.75" width="92" height="51"/>
+  <object id="160" gid="313" x="1019.5" y="1034.5" width="92" height="51"/>
+  <object id="161" type="Checkpoint" gid="348" x="845.167" y="879.833" width="48" height="52">
+   <properties>
+    <property name="Description" value="do not enter"/>
+    <property name="Password" value="pac-maner"/>
+    <property name="Skip Prompt" type="bool" value="false"/>
+    <property name="Unlock Failed Message" value="bitch "/>
+    <property name="Unlocked Message" value="Hoe"/>
+   </properties>
+  </object>
+  <object id="162" gid="304" x="817.25" y="878.083" width="33" height="54"/>
+  <object id="163" gid="304" x="876.25" y="880.417" width="33" height="54"/>
+  <object id="164" gid="304" x="914.917" y="887.083" width="33" height="54"/>
+  <object id="165" gid="304" x="912" y="848" width="33" height="54"/>
+  <object id="166" gid="304" x="917.583" y="819.083" width="33" height="54"/>
+  <object id="167" gid="304" x="916.917" y="786.417" width="33" height="54"/>
+  <object id="168" gid="304" x="922.917" y="761.75" width="33" height="54"/>
+  <object id="169" gid="304" x="916.583" y="718.75" width="33" height="54"/>
+  <object id="170" gid="304" x="886.917" y="719.083" width="33" height="54"/>
+  <object id="171" gid="304" x="868.25" y="721.75" width="33" height="54"/>
+  <object id="172" gid="304" x="846" y="720" width="33" height="54"/>
+  <object id="173" gid="304" x="817.917" y="724.083" width="33" height="54"/>
+  <object id="174" gid="304" x="784.917" y="723.75" width="33" height="54"/>
+  <object id="175" gid="304" x="790.25" y="758.417" width="33" height="54"/>
+  <object id="176" gid="304" x="787.25" y="789.417" width="33" height="54"/>
+  <object id="177" gid="304" x="787.25" y="816.083" width="33" height="54"/>
+  <object id="178" gid="304" x="785.25" y="851.417" width="33" height="54"/>
+  <object id="179" gid="304" x="792.25" y="880.417" width="33" height="54"/>
+  <object id="180" gid="362" x="883.333" y="760" width="26" height="41"/>
+  <object id="183" name="ShaDisHP" type="Passenger Train" x="962.333" y="46.3333">
+   <properties>
+    <property name="Color" value="Green"/>
+    <property name="Direction" value="Up Left"/>
+    <property name="End" value="8,13"/>
+    <property name="Platform Z" value="3"/>
+    <property name="Speed" value="1"/>
+    <property name="Start" value="36,13"/>
+    <property name="Stop" value="21,13"/>
+    <property name="Train Z" value="0"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="187" gid="362" x="822.333" y="757.5" width="26" height="41"/>
+  <object id="221" type="Checkpoint" gid="376" x="510.833" y="738.167" width="48" height="52">
+   <properties>
+    <property name="Description" value="To use this shortcut to Hood1, please deposite 1000 money!"/>
+    <property name="Key Name" value="money"/>
+    <property name="Once" type="bool" value="true"/>
+    <property name="Required Keys" type="int" value="100"/>
+    <property name="Unlock Failed Message" value="Time to start to grinding diva."/>
+    <property name="Unlocked Message" value="Thank you! Have a pleasent day!"/>
+   </properties>
+  </object>
+  <object id="243" name="Cyber Arcade" type="Custom Warp" gid="309" x="816" y="766" width="114" height="64">
+   <properties>
+    <property name="Direction" value="Down Left"/>
+    <property name="Target Area" value="cyber arcade"/>
+    <property name="Target Object" value="127"/>
+   </properties>
+  </object>
+  <object id="244" gid="362" x="852.5" y="755.5" width="26" height="41"/>
+  <object id="272" x="720" y="616">
+   <ellipse/>
+  </object>
+  <object id="273" x="832" y="736">
+   <ellipse/>
+  </object>
+  <object id="274" x="840" y="688">
+   <ellipse/>
+  </object>
+  <object id="275" x="840" y="688">
+   <ellipse/>
+  </object>
+  <object id="276" x="904" y="712">
+   <ellipse/>
+  </object>
+  <object id="277" x="898.667" y="714">
+   <ellipse/>
+  </object>
+  <object id="278" x="912" y="728">
+   <ellipse/>
+  </object>
+  <object id="289" name="Question" type="Shopping question" x="432" y="800">
+   <properties>
+    <property name="Dialogue Type" value="question"/>
+    <property name="Next 1" type="object" value="290"/>
+    <property name="Next 2" type="object" value="291"/>
+    <property name="Text 1" value="Would you like to buy tonkes"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="290" name="Yes" type="Dialogue" x="419" y="752.875">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Next 1" type="object" value="292"/>
+    <property name="Text 1" value="Lovely~!"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="291" name="No" type="Dialogue" x="392" y="757.875">
+   <properties>
+    <property name="Dialogue Type" value="first"/>
+    <property name="Text 1" value="Bummer~"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="292" name="Said Yes Merchant Shop Open" type="Dialogue" x="440" y="776">
+   <properties>
+    <property name="Dialogue Type" value="shop"/>
+    <property name="Item 1" type="object" value="293"/>
+    <property name="Item 2" type="object" value="300"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="293" name="garlic bread" type="item" x="432" y="728">
+   <properties>
+    <property name="Amount" type="int" value="999"/>
+    <property name="Description" value="acesexul behavior"/>
+    <property name="Name" value="garlic bread"/>
+    <property name="Price" type="int" value="20"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="314" name="anserT" type="Dialogue " x="1192" y="1064">
+   <properties>
+    <property name="Dialogue Type" value="quiz"/>
+    <property name="Direction" value="Up Left"/>
+    <property name="Mugshot" value="orange-normal-shanghai"/>
+    <property name="Next 1" type="object" value="316"/>
+    <property name="Next 2" type="object" value="315"/>
+    <property name="Next 3" type="object" value="317"/>
+    <property name="Text 1" value="Red"/>
+    <property name="Text 2" value="Orange"/>
+    <property name="Text 3" value="Blue"/>
+   </properties>
+   <point/>
+  </object>
+  <object id="339" gid="574" x="392" y="152" width="192" height="160"/>
+  <object id="344" gid="574" x="0" y="544" width="192" height="160"/>
+  <object id="350" gid="574" x="864" y="280" width="192" height="160"/>
+  <object id="351" gid="574" x="328" y="744" width="80" height="104"/>
+ </objectgroup>
+</map>

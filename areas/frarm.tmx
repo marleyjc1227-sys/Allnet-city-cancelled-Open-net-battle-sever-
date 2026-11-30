@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<map version="1.10" tiledversion="1.11.2" orientation="isometric" renderorder="right-down" compressionlevel="0" width="18" height="20" tilewidth="64" tileheight="32" infinite="0" nextlayerid="10" nextobjectid="101">
+ <properties>
+  <property name="Background" value="acdc"/>
+  <property name="Name" value="qwerty frarm"/>
+  <property name="Song" value="/server/assets/loop1.ogg"/>
+ </properties>
+ <tileset firstgid="1" source="../assets/tiles/floor.tsx"/>
+ <tileset firstgid="4" source="../assets/tiles/warp.tsx"/>
+ <tileset firstgid="10" source="../assets/tiles/hp_warp.tsx"/>
+ <tileset firstgid="15" source="../assets/tiles/home_warp.tsx"/>
+ <tileset firstgid="20" source="../assets/tiles/tree.tsx"/>
+ <tileset firstgid="24" source="../assets/tiles/coffee.tsx"/>
+ <tileset firstgid="28" source="../assets/tiles/gate.tsx"/>
+ <tileset firstgid="33" source="../assets/tiles/cloud.tsx"/>
+ <tileset firstgid="45" source="../assets/tiles/stairs.tsx"/>
+ <tileset firstgid="48" source="../assets/tiles/central_arrows.tsx"/>
+ <tileset firstgid="52" source="../assets/tiles/EXE6_Shortcuts.tsx"/>
+ <tileset firstgid="84" source="../assets/tiles/bn6_securitycube.tsx"/>
+ <tileset firstgid="98" source="../../../win_client_2_1_7_090826/win_client_2_1_7_090826/resources/ow/tiles/warp.tsx"/>
+ <tileset firstgid="104" source="../../../DawnLibServer-main/DawnLibServer-main/Server_12_22_2021/assets/tiles/central_arrows.tsx"/>
+ <tileset firstgid="108" source="../assets/indy-trains/Cyber_Rail.tsx"/>
+ <tileset firstgid="109" source="../assets/indy-trains/platforms.tsx"/>
+ <tileset firstgid="113" source="../assets/indy-trains/Cyber_Rail_offset.tsx"/>
+ <tileset firstgid="114" source="../assets/tiles/rainbow_floor.tsx"/>
+ <tileset firstgid="130" source="../assets/tiles/WaterTilesV2.tsx"/>
+ <tileset firstgid="166" source="../assets/tiles/BridgeTile.tsx"/>
+ <layer id="1" name="Floor" width="18" height="20">
+  <data encoding="csv">
+117,119,117,119,117,119,139,139,139,139,139,119,117,119,117,119,117,0,
+117,119,117,119,117,119,139,139,139,139,139,119,117,119,117,119,117,0,
+117,119,117,119,117,119,139,139,139,139,139,119,117,119,117,119,117,0,
+117,119,117,119,117,119,139,139,139,139,139,119,117,119,117,119,117,0,
+117,119,117,119,117,119,139,139,139,139,139,119,117,119,117,119,117,0,
+117,119,117,119,117,119,139,139,139,139,139,119,117,119,117,119,117,0,
+117,119,117,119,117,119,139,139,139,139,139,119,117,119,117,119,117,0,
+117,119,117,119,117,119,139,139,139,139,139,119,117,119,117,119,117,0,
+117,119,117,119,117,119,166,166,166,166,167,119,117,119,117,119,117,0,
+117,119,117,119,117,119,166,166,166,166,167,119,117,119,117,119,117,51,
+117,119,117,119,117,119,166,166,166,166,167,119,117,119,117,119,117,0,
+117,119,117,119,117,119,166,166,166,166,167,119,117,119,117,119,117,0,
+117,119,117,119,117,119,166,166,166,166,167,119,117,119,117,119,117,0,
+117,119,117,119,117,119,139,139,139,139,139,119,117,119,117,119,117,0,
+117,119,117,119,117,119,140,140,139,139,139,119,117,119,117,119,117,0,
+117,119,117,119,117,119,140,140,139,139,139,119,117,119,117,119,117,0,
+117,119,117,119,117,119,140,140,139,139,139,119,117,119,117,119,117,0,
+117,119,117,119,117,119,140,140,139,139,139,119,117,119,117,119,117,0,
+117,119,117,119,117,119,140,140,139,139,139,119,117,119,117,119,117,0,
+117,119,117,119,117,119,139,140,139,139,139,119,117,119,117,119,117,0
+</data>
+ </layer>
+ <objectgroup id="5" name="Object Layer">
+  <object id="100" name="To allnet" type="Radius Warp" x="525" y="307">
+   <properties>
+    <property name="Activation Radius" type="float" value="0.6"/>
+    <property name="Arrival Animation" value="arrow_up_right_in"/>
+    <property name="Leave Animation" value="arrow_up_right_out"/>
+    <property name="Target Area" value="allnet"/>
+    <property name="Target Object" value="2"/>
+   </properties>
+   <point/>
+  </object>
+ </objectgroup>
+</map>
